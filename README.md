@@ -36,6 +36,7 @@ WebM pairs a compact browser layout with a home screen and interface you can sha
 - **Widget styles.** 14 clock styles (8 digital, 6 analog), four calendar views and four currency views.
 - **Search bar and shortcuts.** Set the bar's width and height, shortcut size, shortcuts per row and a new vertical list style. Drag one tile onto another to reorder.
 - **Animated logo** and a new tagline: *Fast. Private. Yours.*
+- **All animation only appear if animation effect is toggled on at windows visual settings
 
 ### Privacy and security
 
